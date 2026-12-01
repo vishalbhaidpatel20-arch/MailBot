@@ -1,0 +1,13 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+
+# Android
+local.properties
+.gradle/
+build/
+.idea/
+*.apk
